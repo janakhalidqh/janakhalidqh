@@ -84,15 +84,6 @@ SOC environment simulation covering NTLM brute-force attack detection with autom
 
 <br/>
 
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=janakhalidqh&show_icons=true&theme=default&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janakhalidqh&layout=compact&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=janakhalidqh&hide_border=true" />
-
 </div>
 
 <br/>
